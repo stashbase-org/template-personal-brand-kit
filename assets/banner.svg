@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2172 724" width="2172" height="724">
+  <!-- Line art on a transparent background: warm-gray strokes with soft pastel fills
+       matching StashBase's Notion-style dashboard aesthetic.
+       All elements sit cleanly inside the visible crop band (y 210 to 520). -->
+  <g fill="none" stroke="#6b665f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 16)">
+
+    <!-- Ground baseline -->
+    <path d="M 180 500 H 1995"/>
+
+    <!-- Left: Stack of Past Posts cards -->
+    <g>
+      <g transform="rotate(-7 360 390)">
+        <rect x="258" y="294" width="208" height="176" rx="14" fill="#fffaf0"/>
+        <circle cx="294" cy="332" r="14" fill="#d3e5ef" stroke-width="3.8"/>
+        <path d="M 322 326 H 418 M 322 344 H 386 M 282 378 H 434 M 282 404 H 412 M 282 430 H 368" stroke-width="4"/>
+      </g>
+      <g transform="rotate(4 432 414)">
+        <rect x="330" y="328" width="214" height="168" rx="14" fill="#ffffff"/>
+        <rect x="354" y="352" width="84" height="22" rx="11" fill="#f2e49d" stroke-width="3.6"/>
+        <path d="M 356 398 H 512 M 356 424 H 496 M 356 450 H 452" stroke-width="4.2"/>
+      </g>
+    </g>
+
+    <!-- Soft connecting arrow from Past posts to Open Brand Book -->
+    <path d="M 572 396 Q 620 364 666 382" stroke-dasharray="10 10" stroke-width="4"/>
+    <path d="M 652 368 L 668 383 L 648 392" stroke-width="4"/>
+
+    <!-- Center: Open Brand Book (Left page: My story, Right page: My voice) -->
+    <g>
+      <!-- Colored index tabs on the right edge -->
+      <rect x="1312" y="268" width="46" height="44" rx="10" fill="#e58283"/>
+      <rect x="1312" y="324" width="46" height="44" rx="10" fill="#f2e49d"/>
+      <rect x="1312" y="380" width="46" height="44" rx="10" fill="#cee7aa"/>
+
+      <!-- Hardcover base -->
+      <rect x="700" y="244" width="626" height="256" rx="18" fill="#d3e5ef"/>
+
+      <!-- Left page: My story (timeline & milestones) -->
+      <path d="M 720 232 H 990 C 1004 232 1013 242 1013 256 V 484 C 1013 474 1004 468 992 468 H 720 Z" fill="#ffffff"/>
+      <rect x="752" y="264" width="114" height="26" rx="13" fill="#f2e49d" stroke-width="3.6"/>
+      <path d="M 774 277 H 844" stroke-width="3.8"/>
+      <!-- Story timeline -->
+      <path d="M 776 324 V 434" stroke-width="3.8"/>
+      <circle cx="776" cy="324" r="10" fill="#e58283" stroke-width="3.6"/>
+      <circle cx="776" cy="378" r="10" fill="#f2e49d" stroke-width="3.6"/>
+      <circle cx="776" cy="432" r="10" fill="#cee7aa" stroke-width="3.6"/>
+      <path d="M 804 318 H 962 M 804 334 H 922" stroke-width="4"/>
+      <path d="M 804 372 H 954 M 804 388 H 908" stroke-width="4"/>
+      <path d="M 804 426 H 968 M 804 442 H 932" stroke-width="4"/>
+
+      <!-- Right page: My voice (speech bubble + style rules checklist) -->
+      <path d="M 1013 256 C 1013 242 1022 232 1036 232 H 1306 V 468 H 1034 C 1022 468 1013 474 1013 484 Z" fill="#fffaf0"/>
+      <rect x="1048" y="264" width="114" height="26" rx="13" fill="#cee7aa" stroke-width="3.6"/>
+      <path d="M 1070 277 H 1140" stroke-width="3.8"/>
+      <!-- Speech bubble -->
+      <path d="M 1054 312 H 1264 C 1272 312 1278 318 1278 326 V 364 C 1278 372 1272 378 1264 378 H 1114 L 1084 398 V 378 H 1054 C 1046 378 1040 372 1040 364 V 326 C 1040 318 1046 312 1054 312 Z" fill="#ffffff" stroke-width="4"/>
+      <path d="M 1068 336 H 1244 M 1068 356 H 1196" stroke-width="4"/>
+      <!-- Checklist rows -->
+      <rect x="1050" y="408" width="18" height="18" rx="4" fill="#cee7aa" stroke-width="3.4"/>
+      <path d="M 1054 417 L 1058 421 L 1065 413" stroke-width="3.2"/>
+      <path d="M 1084 417 H 1248" stroke-width="4"/>
+
+      <rect x="1050" y="438" width="18" height="18" rx="4" fill="#cee7aa" stroke-width="3.4"/>
+      <path d="M 1054 447 L 1058 451 L 1065 443" stroke-width="3.2"/>
+      <path d="M 1084 447 H 1216" stroke-width="4"/>
+    </g>
+
+    <!-- Soft connecting arrow from Book to Multi-channel output -->
+    <path d="M 1384 382 Q 1430 362 1474 380" stroke-dasharray="10 10" stroke-width="4"/>
+    <path d="M 1460 366 L 1476 381 L 1456 390" stroke-width="4"/>
+
+    <!-- Right: Multi-channel pieces (LinkedIn, X, Newsletter) + Pen -->
+    <g>
+      <!-- Back card (Newsletter) -->
+      <rect x="1508" y="246" width="218" height="156" rx="14" fill="#cee7aa"/>
+      <rect x="1526" y="274" width="182" height="110" rx="8" fill="#ffffff" stroke-width="3.6"/>
+      <path d="M 1546 302 H 1676 M 1546 326 H 1656 M 1546 350 H 1624" stroke-width="3.8"/>
+
+      <!-- Middle card (LinkedIn / Post) -->
+      <rect x="1566" y="316" width="234" height="184" rx="14" fill="#ffffff"/>
+      <circle cx="1604" cy="356" r="18" fill="#e58283" stroke-width="3.8"/>
+      <rect x="1636" y="344" width="88" height="22" rx="11" fill="#d3e5ef" stroke-width="3.4"/>
+      <path d="M 1590 398 H 1768 M 1590 424 H 1748 M 1590 450 H 1702" stroke-width="4.2"/>
+      <!-- Small badge dots -->
+      <circle cx="1600" cy="476" r="6" fill="#f2e49d" stroke-width="3"/>
+      <circle cx="1624" cy="476" r="6" fill="#cee7aa" stroke-width="3"/>
+      <circle cx="1648" cy="476" r="6" fill="#e58283" stroke-width="3"/>
+
+      <!-- Fountain pen resting on the right -->
+      <g transform="rotate(-52 1866 396)">
+        <rect x="1770" y="382" width="154" height="28" rx="10" fill="#e58283"/>
+        <rect x="1802" y="382" width="18" height="28" fill="#f2e49d"/>
+        <path d="M 1924 382 L 1972 396 L 1924 410 Z" fill="#ffffff"/>
+        <path d="M 1948 396 H 1972" stroke-width="3.6"/>
+        <circle cx="1944" cy="396" r="4" fill="#6b665f" stroke="none"/>
+      </g>
+    </g>
+
+  </g>
+</svg>

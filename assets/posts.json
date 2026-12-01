@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "example": true,
+  "themes": [
+    "Design decisions",
+    "Working solo",
+    "Product craft"
+  ],
+  "ideas": [
+    {
+      "date": "2026-11-20",
+      "idea": "Why a 20-minute text flow beats a week of polished mockups",
+      "theme": "Design decisions",
+      "channel": "Newsletter",
+      "plan": "Expand the billing kickoff story into a short walkthrough of the plain-text checklist I use before opening Figma."
+    },
+    {
+      "date": "2026-11-16",
+      "idea": "Empty states are the first place a product shows whether it respects your time",
+      "theme": "Product craft",
+      "channel": "LinkedIn",
+      "plan": "Contrast a blank table with an empty state that offers one realistic sample item and one clear next step."
+    },
+    {
+      "date": "2026-11-10",
+      "idea": "How I price a four-week redesign without charging by the hour",
+      "theme": "Working solo",
+      "channel": "LinkedIn",
+      "plan": ""
+    },
+    {
+      "date": "2026-11-04",
+      "idea": "Refresh my LinkedIn About section and short speaker bio from My story",
+      "theme": "Working solo",
+      "channel": "Bio",
+      "plan": "Keep both grounded in the B2B onboarding positioning from brand/story.md—plain language, zero buzzwords."
+    }
+  ],
+  "posts": [
+    {
+      "title": "Why I stopped showing mockups in the first week",
+      "file": "2026-11-20-why-i-stopped-showing-mockups-first.md",
+      "theme": "Design decisions",
+      "channel": "LinkedIn",
+      "posted": false
+    },
+    {
+      "title": "Three questions I ask before quoting a redesign",
+      "file": "2026-11-19-three-questions-before-quoting-a-project.md",
+      "theme": "Working solo",
+      "channel": "X",
+      "posted": false
+    },
+    {
+      "title": "Cutting four steps from onboarding",
+      "file": "2026-11-14-cutting-four-steps-from-onboarding.md",
+      "theme": "Design decisions",
+      "channel": "LinkedIn",
+      "posted": true
+    },
+    {
+      "title": "Saying no to a good-paying client",
+      "file": "2026-10-29-saying-no-to-a-good-paying-client.md",
+      "theme": "Working solo",
+      "channel": "LinkedIn",
+      "posted": true
+    },
+    {
+      "title": "The best UX fix was one sentence",
+      "file": "2026-10-16-the-best-ux-fix-was-one-sentence.md",
+      "theme": "Product craft",
+      "channel": "X",
+      "posted": true
+    },
+    {
+      "title": "Why my portfolio stopped winning clients",
+      "file": "2026-10-02-why-my-portfolio-stopped-winning-clients.md",
+      "theme": "Working solo",
+      "channel": "Newsletter",
+      "posted": true
+    },
+    {
+      "title": "Nobody wants a prettier settings page",
+      "file": "2026-09-18-nobody-wants-a-prettier-settings-page.md",
+      "theme": "Product craft",
+      "channel": "LinkedIn",
+      "posted": true
+    }
+  ]
+}
